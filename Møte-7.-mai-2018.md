@@ -44,5 +44,10 @@
 
 ### Veien videre
    - Hva blir klart når i eInnsyn?
-     - 
+     - Validering
+        - Soft validering
+     - Konvertering
+     - Prosessering og lagring av data
+     - Slette meldinger
+     - Visning frontend
    - Hva blir klart når hos arkivleverandørene?
