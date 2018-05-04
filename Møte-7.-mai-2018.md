@@ -31,3 +31,7 @@
    - flere eksempler?
    - laste opp og vise system? (for å sjekke om dataene vises riktig)
    - rapportering av feil/mangler i våre system
+
+### Veien videre
+   - Hva blir klart når i eInnsyn?
+   - Hva blir klart når hos arkivleverandørene?
