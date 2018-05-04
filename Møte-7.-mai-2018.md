@@ -1,10 +1,11 @@
 ## Tidsplan
-
+```
 09:00 - 10:00 Program
 10:00 - 10:10 Kaffe
 10:10 - 11:00 Program
 11:00 - 11:10 Kaffe
 11:10 - 12:30 Program
+```
 
 ## Innhold
 
