@@ -23,6 +23,10 @@
     - Noark 5 blir streng (UUID krav)
     - Noark 4 blir som den er (uten UUID muligheter)
 
+### Avsjekk
+  - Er vi enige?
+  - Må vi ha større endringer for å gå videre?
+
 ### Hva trenger arkivleverandørene?
    - eg. validerings system?
       - hva med soft-feil, eg. de fleste journalposter koblet til Moetesaksregistrering bør være Saksframlegg
