@@ -20,6 +20,10 @@
  - Rekkefølge på sakene i et møte
  - Saker i møte med "sub-saker", eg. delegerte saker
 
+### Status slettemelding
+ - XML eksempel
+ - XSD
+
 ### Status Postjournal
  - Hvordan påvirker dette levering av Journalpost/Saksmappe?
     - Noark 5 blir streng (UUID krav)
@@ -40,4 +44,5 @@
 
 ### Veien videre
    - Hva blir klart når i eInnsyn?
+     - 
    - Hva blir klart når hos arkivleverandørene?
