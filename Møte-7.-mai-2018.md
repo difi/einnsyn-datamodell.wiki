@@ -23,6 +23,8 @@
 ### Status trekke-tilbake-melding
  - XML eksempel
  - XSD
+ - Namespace?
+ - Ønsker dere å levere mer data?
 
 ### Status Postjournal
  - Hvordan påvirker dette levering av Journalpost/Saksmappe?
