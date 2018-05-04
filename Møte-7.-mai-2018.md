@@ -27,6 +27,12 @@
  - Gå gjennom tilbakemelding fra Evry
    - UUID på Klasse
    - Slå sammen Registrering og Basisregistrering
+   - Saksnummer for Moetesaksregistrering (Utvalgssak)
+   - Hashbaserte UUID (falske UUIDer)
+   - Enum (opplisting av faste verdier)
+     - moetesakstype
+     - moetedokumentregistreringstype
+     - ellers likt med Noark 5.3.1
  - Selve overføringen
     - Hva skal overføres (følge lenker)?
     - finne UUID på tvers av systemer (skal vi ha en tjeneste på eInnsyn for oppslag/søk)?
@@ -60,11 +66,11 @@
 ### Veien videre
    - Hva blir klart når i eInnsyn?
      - Validering
-        - XSD
-        - SHACL
-        - Soft validering
-     - Konvertering til JSON-LD
-     - Prosessering og lagring av data
-     - Trekke-tilbake meldinger
-     - Visning frontend
+        - XSD ✓
+        - SHACL ✓
+        - Soft validering (2-3 uker frem i tid)
+     - Konvertering til JSON-LD ✓
+     - Prosessering og lagring av data (1-2 uker frem i tid)
+     - Trekke-tilbake meldinger (2-3 uker frem i tid)
+     - Visning frontend (juni)
    - Hva blir klart når hos arkivleverandørene?
