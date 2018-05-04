@@ -3,6 +3,11 @@
   - XSD se på diff
      - rydde opp i linjeskifte i XSD
      - fjerne UUID for Klasse og Klassifikasjon, og referanseTilKlasse
+  - Status Difi (hva har vi gjort?)
+      - XSD
+      - Eksempler
+      - Validering
+      - Konvertering 
 
 ### Tilbakemeldinger
  - Gå gjennom tilbakemelding fra Evry
