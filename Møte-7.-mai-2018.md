@@ -1,4 +1,5 @@
 ### Generell gjennomgang av det vi har gjort
+  - Gå gjennom skissen igjen
   - XML eksempel
   - XSD se på diff
      - rydde opp i linjeskifte i XSD
