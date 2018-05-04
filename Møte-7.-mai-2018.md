@@ -17,6 +17,11 @@
  - Rekkefølge på sakene i et møte
  - Saker i møte med "sub-saker", eg. delegerte saker
 
+### Status Journalpost
+ - Hvordan påvirker dette levering av Journalpost/Saksmappe?
+    - Noark 5 blir streng (UUID krav)
+    - Noark 4 blir som den er (uten UUID muligheter)
+
 ### Hva trenger arkivleverandørene?
    - eg. validerings system?
       - hva med soft-feil, eg. de fleste journalposter koblet til Moetesaksregistrering bør være Saksframlegg
