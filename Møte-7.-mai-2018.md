@@ -20,7 +20,7 @@
  - Rekkefølge på sakene i et møte
  - Saker i møte med "sub-saker", eg. delegerte saker
 
-### Status slettemelding
+### Status trekke-tilbake-melding
  - XML eksempel
  - XSD
 
@@ -45,9 +45,11 @@
 ### Veien videre
    - Hva blir klart når i eInnsyn?
      - Validering
+        - XSD
+        - SHACL
         - Soft validering
-     - Konvertering
+     - Konvertering til JSON-LD
      - Prosessering og lagring av data
-     - Slette meldinger
+     - Trekke-tilbake meldinger
      - Visning frontend
    - Hva blir klart når hos arkivleverandørene?
