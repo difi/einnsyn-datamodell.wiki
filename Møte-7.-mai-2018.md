@@ -1,1 +1,22 @@
-a
+### Generell gjennomgang av det vi har gjort
+  - XML eksempel
+  - XSD se på diff
+     - rydde opp i linjeskifte i XSD
+     - fjerne UUID for Klasse og Klassifikasjon, og referanseTilKlasse
+
+### Tilbakemeldinger
+ - Gå gjennom tilbakemelding fra Evry
+ - Selve overføringen
+    - Hva skal overføres (følge lenker)?
+    - finne UUID på tvers av systemer (skal vi ha en tjeneste på eInnsyn for oppslag/søk)?
+ - Rekkefølge på sakene i et møte
+ - Saker i møte med "sub-saker", eg. delegerte saker
+
+### Hva trenger arkivleverandørene?
+   - eg. validerings system?
+      - hva med soft-feil, eg. de fleste journalposter koblet til Moetesaksregistrering bør være Saksframlegg
+   - konverteringstjeneste (noark -> json-ld)
+   - hjelp og bistand?
+   - flere eksempler?
+   - laste opp og vise system? (for å sjekke om dataene vises riktig)
+   - rapportering av feil/mangler i våre system
