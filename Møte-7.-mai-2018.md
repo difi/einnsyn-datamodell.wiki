@@ -44,6 +44,8 @@
  - XSD
  - Namespace?
  - Ønsker dere å levere mer data?
+   - likt som noark 5 (for å gjennbruke eksisterende)
+   - for debugging og logging
 
 ### Status Postjournal
  - Hvordan påvirker dette levering av Journalpost/Saksmappe?
