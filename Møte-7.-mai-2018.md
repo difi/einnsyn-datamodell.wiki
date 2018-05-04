@@ -14,6 +14,8 @@
 
 ### Tilbakemeldinger
  - Gå gjennom tilbakemelding fra Evry
+   - UUID på Klasse
+   - Slå sammen Registrering og Basisregistrering
  - Selve overføringen
     - Hva skal overføres (følge lenker)?
     - finne UUID på tvers av systemer (skal vi ha en tjeneste på eInnsyn for oppslag/søk)?
