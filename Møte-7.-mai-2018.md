@@ -8,6 +8,7 @@
       - Eksempler
       - Validering
       - Konvertering 
+  - Historiske data? UUID v/5
 
 ### Tilbakemeldinger
  - Gå gjennom tilbakemelding fra Evry
@@ -17,7 +18,7 @@
  - Rekkefølge på sakene i et møte
  - Saker i møte med "sub-saker", eg. delegerte saker
 
-### Status Journalpost
+### Status Postjournal
  - Hvordan påvirker dette levering av Journalpost/Saksmappe?
     - Noark 5 blir streng (UUID krav)
     - Noark 4 blir som den er (uten UUID muligheter)
