@@ -1,4 +1,5 @@
 ### Generell gjennomgang av det vi har gjort
+  - Intro til Github siden - hvordan rapportere issues der?
   - Gå gjennom skissen igjen
   - XML eksempel
   - XSD se på diff
