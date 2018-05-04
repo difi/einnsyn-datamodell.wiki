@@ -1,3 +1,13 @@
+## Tidsplan
+
+09:00 - 10:00 Program
+10:00 - 10:10 Kaffe
+10:10 - 11:00 Program
+11:00 - 11:10 Kaffe
+11:10 - 12:30 Program
+
+## Innhold
+
 ### Generell gjennomgang av det vi har gjort
   - Intro til Github siden - hvordan rapportere issues der? (Ernst dokumenterer issues fra møtet fortløpende i Github)
   - Gå gjennom skissen igjen
