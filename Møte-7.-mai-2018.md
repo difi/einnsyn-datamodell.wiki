@@ -23,6 +23,8 @@ Ingen UUID på klasse eller klassifikasjon. Beholdes på arkiv og arkivdel.
 
 Ingen behov for å ivareta rekkefølgen som saker blir satt opp i et møte. Det blir tre felter for saksnummer for møte. 
 
+Api på eInnsyn for å finne en UUID, ved bruk av foelgsakenreferanse. APIet kan brukes av arkivsystement for å lage et GUI for å koble en en saksframlegg-journalpost til en eksisterende en på eInnsyn på tvers av arkivsystem.
+
 
 ### Status trekke-tilbake-melding
 Gjennomgang av XSD og XML. Skal ta en avsjekk med Oivind i arkivverket angående namespace.
@@ -47,11 +49,12 @@ Følgende issues må løses i XSDen:
  - [#6](../issues/6)
  - [#7](../issues/7)
 
-
-  - Er vi enige?
-  - Må vi ha større endringer for å gå videre?
-
 ### Hva trenger arkivleverandørene?
+
+Behov for valideringstejenste og test einnsyn system. Også tydelig behov for å vite hva som skjer etter opplasting, følge prosesseringen og tilbakemelding tidlig om feil.
+
+Ikke behov for konverteringstjeneste.
+
    - eg. validerings system?
       - hva med soft-feil, eg. de fleste journalposter koblet til Moetesaksregistrering bør være Saksframlegg
    - konverteringstjeneste (noark -> json-ld)
@@ -61,13 +64,6 @@ Følgende issues må løses i XSDen:
    - rapportering av feil/mangler i våre system
 
 ### Veien videre
-   - Hva blir klart når i eInnsyn?
-     - Validering
-        - XSD ✓
-        - SHACL ✓
-        - Soft validering (2-3 uker frem i tid)
-     - Konvertering til JSON-LD ✓
-     - Prosessering og lagring av data (1-2 uker frem i tid)
-     - Trekke-tilbake meldinger (2-3 uker frem i tid)
-     - Visning frontend (juni)
-   - Hva blir klart når hos arkivleverandørene?
+Som på Slides. Arkivlevernadørene indikerer implementasjon påbegynt tidligst på høsten.
+
+Også noe diskusjon om andre kommuner, KS, og svar-ut. 
