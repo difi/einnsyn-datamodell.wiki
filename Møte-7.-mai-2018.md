@@ -40,7 +40,7 @@ Det blir behov for en løsning som kan håndtere både gammel og ny ID fremgangs
 Det ble enighet om datamodellen for møte, men med forbehold om at justeringer må være mulig etterhvert som man tar den i bruk. 
 
 Følgende issues må løses i XSDen:
-[#1](#1)
+ - [#1](../issues/1)
 
   - Er vi enige?
   - Må vi ha større endringer for å gå videre?
