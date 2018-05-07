@@ -41,6 +41,12 @@ Det ble enighet om datamodellen for møte, men med forbehold om at justeringer m
 
 Følgende issues må løses i XSDen:
  - [#1](../issues/1)
+ - [#2](../issues/2)
+ - [#4](../issues/4)
+ - [#5](../issues/5)
+ - [#6](../issues/6)
+ - [#7](../issues/7)
+
 
   - Er vi enige?
   - Må vi ha større endringer for å gå videre?
