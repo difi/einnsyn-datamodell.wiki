@@ -7,7 +7,7 @@
 11:10 - 12:30 Program
 ```
 
-## Innhold
+## Referat
 
 ### Generell gjennomgang av det vi har gjort
 Gjennomgang av skisse og XSD. Flere kommentarer og forslag til endringer. Dokumenter som issue her på github.
