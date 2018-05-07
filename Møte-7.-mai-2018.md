@@ -10,49 +10,35 @@
 ## Innhold
 
 ### Generell gjennomgang av det vi har gjort
-  - Intro til Github siden - hvordan rapportere issues der? (Ernst dokumenterer issues fra møtet fortløpende i Github)
-  - Gå gjennom skissen igjen
-  - XML eksempel
-  - XSD se på diff
-     - rydde opp i linjeskifte i XSD
-     - fjerne UUID for Klasse og Klassifikasjon, og referanseTilKlasse
-  - Status Difi (hva har vi gjort?)
-      - XSD
-      - Eksempler
-      - Validering
-      - Konvertering 
-  - Historiske data? UUID v/5
+Gjennomgang av skisse og XSD. Flere kommentarer og forslag til endringer. Dokumenter som issue her på github.
+
+Det ene xml eksempelet er ufullstendig. Difi skal utbedre.
+
+UUID må være type 1,2 eller 4. Versjon 3 og 5 (kompositt og hashbasert) blir kun for historiske data. For å lette overgangen så vil einnsyn-klienten få en tabell for mapping til UUID for de som ønsker dette. Primært for noark 5 xml.
+
 
 ### Tilbakemeldinger
- - Gå gjennom tilbakemelding fra Evry
-   - UUID på Klasse
-   - Slå sammen Registrering og Basisregistrering
-   - Saksnummer for Moetesaksregistrering (Utvalgssak)
-   - Hashbaserte UUID (falske UUIDer)
-   - Enum (opplisting av faste verdier)
-     - moetesakstype
-     - moetedokumentregistreringstype
-     - ellers likt med Noark 5.3.1
- - Selve overføringen
-    - Hva skal overføres (følge lenker)?
-    - finne UUID på tvers av systemer (skal vi ha en tjeneste på eInnsyn for oppslag/søk)?
- - Rekkefølge på sakene i et møte
- - Saker i møte med "sub-saker", eg. delegerte saker
+
+Ingen UUID på klasse eller klassifikasjon. Beholdes på arkiv og arkivdel.
+
+Ingen behov for å ivareta rekkefølgen som saker blir satt opp i et møte. Det blir tre felter for saksnummer for møte. 
+
 
 ### Status trekke-tilbake-melding
- - XML eksempel
- - XSD
- - Namespace?
- - Ønsker dere å levere mer data?
-   - likt som noark 5 (for å gjennbruke eksisterende)
-   - for debugging og logging
+Gjennomgang av XSD og XML. Skal ta en avsjekk med Oivind i arkivverket angående namespace.
+
+Blir ikke flere felt enn systemID. Det er ikke nevnt på møtet, men det blir naturligvis også en json-lyd variant av trekke-tilbake-meldinger. 
+
+Trekke-tilbake skal skje når noe som ikke kan overskrives skal fjernes fra eInnsyn. Man trenger ikke å trekke tilbake for å fjerne ett fulltekstpublsert dokument, her kan journalposten publiseres på nytt uten dokumentobjektet/beskrivelsen. 
+
+Trekke-tilbake meldinger skal kun forekomme der noe skal fjernes fra eInnsyn, f.eks. hvis en sak ikke skal tas opp i et møte likevel. Hvis det sendes meldinger for alt i et møte, for å kunne republisere hele møtet, så vil dette ødelegge for abonnere-på-søk for sluttbrukerne; de vil få e-post med nye treff hver gang møtet da blir republisert. 
 
 ### Status Postjournal
- - Hvordan påvirker dette levering av Journalpost/Saksmappe?
-    - Noark 5 blir streng (UUID krav)
-    - Noark 4 blir som den er (uten UUID muligheter)
+Det blir behov for en løsning som kan håndtere både gammel og ny ID fremgangsmåte, slik at man kan gå over til å levere alternativ én med UUID for de som har levert alternativ én i dag. DIFI må utrede mer.
 
 ### Avsjekk
+Det ble enighet om datamodellen for møte, men med forbehold om at justeringer må være mulig etterhvert som man tar den i bruk. 
+
   - Er vi enige?
   - Må vi ha større endringer for å gå videre?
 
