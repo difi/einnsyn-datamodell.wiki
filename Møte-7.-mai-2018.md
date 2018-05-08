@@ -55,14 +55,6 @@ Behov for valideringstejenste og test einnsyn system. Også tydelig behov for å
 
 Ikke behov for konverteringstjeneste.
 
-   - eg. validerings system?
-      - hva med soft-feil, eg. de fleste journalposter koblet til Moetesaksregistrering bør være Saksframlegg
-   - konverteringstjeneste (noark -> json-ld)
-   - hjelp og bistand?
-   - flere eksempler?
-   - laste opp og vise system? (for å sjekke om dataene vises riktig)
-   - rapportering av feil/mangler i våre system
-
 ### Veien videre
 Som på Slides. Arkivlevernadørene indikerer implementasjon påbegynt tidligst på høsten.
 
