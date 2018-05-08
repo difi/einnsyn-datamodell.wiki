@@ -1,4 +1,4 @@
-#Presentasjon#: https://docs.google.com/presentation/d/1-5BVrZhM8UhM85Fd2IuOzNgbEdqusvQqaN5wL_sML5Y/edit?usp=sharing
+**Presentasjon** : https://docs.google.com/presentation/d/1-5BVrZhM8UhM85Fd2IuOzNgbEdqusvQqaN5wL_sML5Y/edit?usp=sharing
 
 ## Tidsplan
 ```
