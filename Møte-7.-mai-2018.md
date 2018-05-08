@@ -1,3 +1,5 @@
+#Presentasjon#: https://docs.google.com/presentation/d/1-5BVrZhM8UhM85Fd2IuOzNgbEdqusvQqaN5wL_sML5Y/edit?usp=sharing
+
 ## Tidsplan
 ```
 09:00 - 10:00 Program
